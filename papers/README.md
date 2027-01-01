@@ -71,6 +71,7 @@ Deduplication rules:
 | 35 | 72 | 2023 | [Unleashing Infinite-Length Input Capacity for LLMs with Self-Controlled Memory System](https://github.com/WooooDyy/LLM-Agent-Paper-List#113-memory) | T3, T10 | GitHub list, arXiv | Boundary long-context memory method relevant to agent-memory mechanisms. |
 | 36 | 72 | 2023 | [Communicative Agents for Software Development](https://github.com/WooooDyy/LLM-Agent-Paper-List#113-memory) | T4, T10 | GitHub list, arXiv | Software-agent work where memory is supporting rather than primary. |
 | 37 | 70 | 2022 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | T10 | arXiv | Boundary agent pattern; important for agent loops, but persistent memory is not the main contribution. |
+| TBD | TBD | 2026 | [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | T4, T7 | arXiv | Distills user-agent trajectories into lessons scoped to a user-agent pair, user, agent, or everyone, and introduces CrossLearnBench with preference and privacy probes. |
 
 ## Curated GitHub Paper Lists
 
